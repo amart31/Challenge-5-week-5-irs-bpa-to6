@@ -1,0 +1,7 @@
+{
+  "feature": "other_income_amt",
+  "training_average": 7584.05,
+  "batch_average": 14959.356,
+  "action": "retrain",
+  "reason": "other_income_amt nearly doubled, from an average of 7584.05 in training to 14959.356 in the later-season batch, so the champion (version 1) now sees other income well outside what it was trained on. Retrain on returns that include the later season. Next I will watch agi_amt and total_income, which rose about 12% with it, and check whether other_income_amt starts deciding the score on its own."
+}

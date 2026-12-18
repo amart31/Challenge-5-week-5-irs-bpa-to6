@@ -1,0 +1,150 @@
+{
+  "summary": {
+    "started": "2026-12-18T15:47:53+00:00",
+    "ended": "2026-12-18T15:47:55+00:00",
+    "broken": 3,
+    "unbroken_failed_share": 0.0
+  },
+  "calls": [
+    {
+      "call": 1,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 273
+    },
+    {
+      "call": 2,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 100
+    },
+    {
+      "call": 3,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 116
+    },
+    {
+      "call": 4,
+      "broken": "a wrong token",
+      "status": 401,
+      "result": "no score now",
+      "ms": 53
+    },
+    {
+      "call": 5,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 94
+    },
+    {
+      "call": 6,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 94
+    },
+    {
+      "call": 7,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 104
+    },
+    {
+      "call": 8,
+      "broken": null,
+      "status": 200,
+      "result": "yes",
+      "ms": 96
+    },
+    {
+      "call": 9,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 53
+    },
+    {
+      "call": 10,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 96
+    },
+    {
+      "call": 11,
+      "broken": "a required field left out",
+      "status": 400,
+      "result": "no score now",
+      "ms": 101
+    },
+    {
+      "call": 12,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 74
+    },
+    {
+      "call": 13,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 77
+    },
+    {
+      "call": 14,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 94
+    },
+    {
+      "call": 15,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 99
+    },
+    {
+      "call": 16,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 124
+    },
+    {
+      "call": 17,
+      "broken": "a timeout far too short",
+      "status": null,
+      "result": "no score now",
+      "ms": 33
+    },
+    {
+      "call": 18,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 56
+    },
+    {
+      "call": 19,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 95
+    },
+    {
+      "call": 20,
+      "broken": null,
+      "status": 200,
+      "result": "no",
+      "ms": 63
+    }
+  ]
+}

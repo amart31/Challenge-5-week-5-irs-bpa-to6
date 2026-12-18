@@ -1,0 +1,20 @@
+{
+  "model": "course.learner_131.case_selection_model",
+  "model_description": "Gives each Lakeview examination case a score, a relative risk indicator used for training and shown in the case page, it is never a finding about a taxpayer.",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "9fe9253e141248ff848e7d189bf5eb90",
+      "description": "Version 1, from run fe9253e141248ff848e7d189bf5eb90, was trained on the course's training table with week 4's features and is the version in use (champion) that scores Lakeview cases."
+    },
+    {
+      "version": "2",
+      "run_id": "b41ed1c4c8fc4564b438ff7c82bdd6a4",
+      "description": "No longer in use: rolled back to version 1 because the case review team found this candidate, trained without the other income field (line 8), selected only 8 of 15 reviewed returns where the tax was wrong, against 14 for version 1. It missed 6 cases that each report other income above $15,000: CS-2026-0412, CS-2026-0419, CS-2026-0423, CS-2026-0431, CS-2026-0436 and CS-2026-0440."
+    }
+  ],
+  "read_at": "2026-12-18T16:06:54+00:00"
+}
